@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificaciones BPM y HACCP</title>
+<style>
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin:0;
+    padding:0;
+    background:linear-gradient(135deg,#0a5c36,#0f8f55);
+    color:#333;
+}
+header{
+    text-align:center;
+    padding:40px 20px;
+    color:white;
+}
+.logo{
+    width:120px;
+    margin:auto;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    margin-bottom:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+h2{
+    color:#0a5c36;
+}
+.price{
+    font-size:30px;
+    color:#d32f2f;
+    font-weight:bold;
+}
+.btn{
+    display:inline-block;
+    padding:15px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:10px;
+}
+.whatsapp{
+    background:#25D366;
+    color:white;
+}
+.pay{
+    background:#ff9800;
+    color:white;
+}
+.btn:hover{
+    opacity:0.9;
+}
+form input, form select{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+form button{
+    width:100%;
+    padding:15px;
+    background:#0a5c36;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+form button:hover{
+    background:#087144;
+}
+.qr{
+    width:200px;
+    margin-top:15px;
+}
+footer{
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <!-- LOGO SVG -->
+    <div class="logo">
+        <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="45" fill="white"/>
+            <text x="50%" y="45%" text-anchor="middle" fill="#0a5c36" font-size="18" font-weight="bold">BPM</text>
+            <text x="50%" y="65%" text-anchor="middle" fill="#0a5c36" font-size="14">HACCP</text>
+        </svg>
+    </div>
+    <h1>Certificaciones y Capacitaciones en BPM y HACCP</h1>
+    <p>Capacítate 1 mes y obtén tu certificado</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📚 Programa de Capacitación</h2>
+        <ul>
+            <li>Buenas Prácticas de Manufactura (BPM)</li>
+            <li>Sistema HACCP</li>
+            <li>Certificado Digital Incluido</li>
+            <li>Duración: 1 Mes</li>
+        </ul>
+        <p class="price">S/ 120 soles</p>
+
+        <a class="btn whatsapp" href="https://wa.me/51963397938?text=Hola%20quiero%20inscribirme%20al%20curso%20de%20BPM%20y%20HACCP" target="_blank">
+            📲 Inscribirme por WhatsApp
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>📝 Formulario de Inscripción</h2>
+        <form onsubmit="enviarWhatsApp(); return false;">
+            <input type="text" id="nombre" placeholder="Nombre completo" required>
+            <input type="tel" id="telefono" placeholder="Número de celular" required>
+            <input type="email" id="correo" placeholder="Correo electrónico" required>
+            <select id="modalidad" required>
+                <option value="">Seleccione modalidad</option>
+                <option>Virtual</option>
+                <option>Semipresencial</option>
+            </select>
+            <button type="submit">Enviar Inscripción</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>💳 Métodos de Pago</h2>
+        <p><strong>Yape:</strong> 963397938</p>
+        <p><strong>Cuenta Bancaria:</strong></p>
+        <p>Banco: _______________________</p>
+        <p>N° Cuenta: _______________________</p>
+        <p>CCI: _______________________</p>
+
+        <!-- BOTÓN DE PAGO -->
+        <a class="btn pay" href="https://wa.me/51963397938?text=Hola%20ya%20realic%C3%A9%20el%20pago%20de%20120%20soles%20adjunto%20mi%20comprobante" target="_blank">
+            💰 Enviar Comprobante de Pago
+        </a>
+
+        <p>Escanea el QR de Yape:</p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=YAPE-963397938" class="qr">
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Certificaciones BPM y HACCP | WhatsApp: 963397938
+</footer>
+
+<script>
+function enviarWhatsApp(){
+    var nombre = document.getElementById("nombre").value;
+    var telefono = document.getElementById("telefono").value;
+    var correo = document.getElementById("correo").value;
+    var modalidad = document.getElementById("modalidad").value;
+
+    var mensaje = "Hola, quiero inscribirme:%0A%0A" +
+                  "Nombre: " + nombre + "%0A" +
+                  "Teléfono: " + telefono + "%0A" +
+                  "Correo: " + correo + "%0A" +
+                  "Modalidad: " + modalidad;
+
+    window.open("https://wa.me/51963397938?text=" + mensaje, "_blank");
+}
+</script>
+
+</body>
+</html>
